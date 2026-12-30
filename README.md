@@ -4,7 +4,7 @@
 稳定版存档：<https://github.com/bigmangos/chrome-offline-installer/releases>
 
 最近一次检测更新时间（UTC+8）：
-2026-12-30 21:50:38
+2026-12-31 04:35:56
 
 ## Contents
 
@@ -78,17 +78,17 @@ x86 162.0.8222.0_chrome_installer_uncompressed.exe 295d8a8362f5f2d0a66f86b69f828
 
 | Architecture | Version | Size | SHA-256 | Download |
 |--------------|---------|------|---------|----------|
-| **X64** | `162.0.8248.0` | 748.48 MB | `67a3521e...` | [url-0](http://edgedl.me.gvt1.com/edgedl/release2/chrome/adyiy2gkx3cmanh45oklaiakaaba_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-1](https://edgedl.me.gvt1.com/edgedl/release2/chrome/adyiy2gkx3cmanh45oklaiakaaba_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-2](http://dl.google.com/release2/chrome/adyiy2gkx3cmanh45oklaiakaaba_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-3](https://dl.google.com/release2/chrome/adyiy2gkx3cmanh45oklaiakaaba_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-4](http://www.google.com/dl/release2/chrome/adyiy2gkx3cmanh45oklaiakaaba_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-5](https://www.google.com/dl/release2/chrome/adyiy2gkx3cmanh45oklaiakaaba_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe)  |
-| **ARM64** | `162.0.8248.0` | 694.91 MB | `3548b2fe...` | [url-0](http://edgedl.me.gvt1.com/edgedl/release2/chrome/adce6cojjwmqsk2igndvbsaoxduq_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-1](https://edgedl.me.gvt1.com/edgedl/release2/chrome/adce6cojjwmqsk2igndvbsaoxduq_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-2](http://dl.google.com/release2/chrome/adce6cojjwmqsk2igndvbsaoxduq_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-3](https://dl.google.com/release2/chrome/adce6cojjwmqsk2igndvbsaoxduq_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-4](http://www.google.com/dl/release2/chrome/adce6cojjwmqsk2igndvbsaoxduq_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-5](https://www.google.com/dl/release2/chrome/adce6cojjwmqsk2igndvbsaoxduq_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe)  |
-| **X86** | `162.0.8248.0` | 427.24 MB | `a0bda96f...` | [url-0](http://edgedl.me.gvt1.com/edgedl/release2/chrome/b2foyw4xeuykvastkaxgfuoxem_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-1](https://edgedl.me.gvt1.com/edgedl/release2/chrome/b2foyw4xeuykvastkaxgfuoxem_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-2](http://dl.google.com/release2/chrome/b2foyw4xeuykvastkaxgfuoxem_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-3](https://dl.google.com/release2/chrome/b2foyw4xeuykvastkaxgfuoxem_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-4](http://www.google.com/dl/release2/chrome/b2foyw4xeuykvastkaxgfuoxem_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe) [url-5](https://www.google.com/dl/release2/chrome/b2foyw4xeuykvastkaxgfuoxem_162.0.8248.0/162.0.8248.0_chrome_installer_uncompressed.exe)  |
+| **X64** | `162.0.8249.0` | 749.61 MB | `34762517...` | [url-0](http://edgedl.me.gvt1.com/edgedl/release2/chrome/dnueiwdgutgiiqjjobdeu5vsna_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-1](https://edgedl.me.gvt1.com/edgedl/release2/chrome/dnueiwdgutgiiqjjobdeu5vsna_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-2](http://dl.google.com/release2/chrome/dnueiwdgutgiiqjjobdeu5vsna_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-3](https://dl.google.com/release2/chrome/dnueiwdgutgiiqjjobdeu5vsna_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-4](http://www.google.com/dl/release2/chrome/dnueiwdgutgiiqjjobdeu5vsna_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-5](https://www.google.com/dl/release2/chrome/dnueiwdgutgiiqjjobdeu5vsna_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe)  |
+| **ARM64** | `162.0.8249.0` | 694.89 MB | `20e61d67...` | [url-0](http://edgedl.me.gvt1.com/edgedl/release2/chrome/id5wwik47fwe35rwydzub4l4fe_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-1](https://edgedl.me.gvt1.com/edgedl/release2/chrome/id5wwik47fwe35rwydzub4l4fe_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-2](http://dl.google.com/release2/chrome/id5wwik47fwe35rwydzub4l4fe_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-3](https://dl.google.com/release2/chrome/id5wwik47fwe35rwydzub4l4fe_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-4](http://www.google.com/dl/release2/chrome/id5wwik47fwe35rwydzub4l4fe_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-5](https://www.google.com/dl/release2/chrome/id5wwik47fwe35rwydzub4l4fe_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe)  |
+| **X86** | `162.0.8249.0` | 427.17 MB | `29983d31...` | [url-0](http://edgedl.me.gvt1.com/edgedl/release2/chrome/b4nfn5gqy5rethojbklcujk6le_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-1](https://edgedl.me.gvt1.com/edgedl/release2/chrome/b4nfn5gqy5rethojbklcujk6le_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-2](http://dl.google.com/release2/chrome/b4nfn5gqy5rethojbklcujk6le_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-3](https://dl.google.com/release2/chrome/b4nfn5gqy5rethojbklcujk6le_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-4](http://www.google.com/dl/release2/chrome/b4nfn5gqy5rethojbklcujk6le_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe) [url-5](https://www.google.com/dl/release2/chrome/b4nfn5gqy5rethojbklcujk6le_162.0.8249.0/162.0.8249.0_chrome_installer_uncompressed.exe)  |
 
 <details>
 <summary>Full SHA-256 (sha256sum -c)</summary>
 
 ```
-x64 162.0.8248.0_chrome_installer_uncompressed.exe 67a3521ea2925c9b139f025bc88c332096629a90f95a1b9edb514d4caa1e9c8f
-arm64 162.0.8248.0_chrome_installer_uncompressed.exe 3548b2fe1286a0072ab98b1976676e20f17fc97273e4334d0c551125cf9d05d0
-x86 162.0.8248.0_chrome_installer_uncompressed.exe a0bda96f17a0e1c950718f7d8ff32c61073069bc57de398a67ef6dc273ff1b3a
+x64 162.0.8249.0_chrome_installer_uncompressed.exe 3476251755ab54b488c543167610600ac24fea2a9f3ee0edf6605a07e1fa57a2
+arm64 162.0.8249.0_chrome_installer_uncompressed.exe 20e61d67bee730a361bc6a5885a9ee5ecff2bc1e401201ffa8e7bdbc494e6764
+x86 162.0.8249.0_chrome_installer_uncompressed.exe 29983d3164df40c34fedc2e017da72d761500ca4b8a87f38ee07e5f7205aaf4b
 ```
 
 </details>
