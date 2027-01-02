@@ -4,7 +4,7 @@
 稳定版存档：<https://github.com/bigmangos/chrome-offline-installer/releases>
 
 最近一次检测更新时间（UTC+8）：
-2027-01-02 21:14:35
+2027-01-03 03:15:18
 
 ## Contents
 
